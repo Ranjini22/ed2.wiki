@@ -1,0 +1,28 @@
+### 1.problem definition
+
+Design a machine for folding clothes with power backup, control remotely and should be portable by wheels. that should provide the features of sensing and must display the number of clothes folded with acknowledgement function. weight of the machine should exceed 2 kg and cost of the machine should not exceed rs 5000. the machine should be able to fold 4 clthes in 30 minutes.
+
+### 2.usecase diagram 
+
+
+
+### 3.functional structure
+
+
+|usecases| subfunctions list|
+|---|---|
+|enter the cloth| display options like dusting,ironing,acknowledes the user abouut number of clothes added|
+|placing the cloth in correct position| indicates the user to place the clothes in correct position|
+|cleaning the machine| gives indication after every 30 minutes|
+collecting the clothes| dispenses the folded cloth|
+
+### 4.inputs and outputrs of the system
+|inputs| outputs|
+|---|---|
+|1.unfolded cloth| folded cloth|
+|2.electricity| display|
+|3.user input| acknowledgement|
+
+### 5.blackbox model
+
+
