@@ -25,6 +25,10 @@ collecting the clothes| dispenses the folded cloth|
 
 ### 5.black box model
 
+
+![black box](https://user-images.githubusercontent.com/42872650/47344896-2b69f380-d6c7-11e8-8fbb-a66d781649a3.PNG)
+
+
 ### 6.glass box representation of the above system
 
 
