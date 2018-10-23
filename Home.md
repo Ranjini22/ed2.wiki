@@ -48,3 +48,6 @@ collecting the clothes| dispenses the folded cloth|
 
 ### 8.Conceptual models
 
+
+![new doc 2018-10-23 12 42 50_2](https://user-images.githubusercontent.com/42872650/47348781-d383ba80-d6cf-11e8-8432-07ab0b05f6bb.jpg)
+
