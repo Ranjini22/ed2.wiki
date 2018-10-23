@@ -53,5 +53,5 @@ collecting the clothes| dispenses the folded cloth|
 
 
 
-2.
+2.![cf machine](https://user-images.githubusercontent.com/42872650/47349550-7be64e80-d6d1-11e8-86a4-160f2e443adb.PNG)
 
