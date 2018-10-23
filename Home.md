@@ -1,12 +1,15 @@
-### 1.problem definition
+### 1.Problem definition
 
 Design a machine for folding clothes with power backup, control remotely and should be portable by wheels. that should provide the features of sensing and must display the number of clothes folded with acknowledgement function. weight of the machine should exceed 2 kg and cost of the machine should not exceed rs 5000. the machine should be able to fold 4 clthes in 30 minutes.
 
-### 2.usecase diagram 
+### 2.Usecase diagram
+
+
+![usecase diagram](https://user-images.githubusercontent.com/42872650/47345519-91a34600-d6c8-11e8-9a80-cc5777c7ee3f.PNG) 
 
 
 
-### 3.functional structure
+### 3.Functional structure
 
 
 |usecases| subfunctions list|
@@ -16,30 +19,32 @@ Design a machine for folding clothes with power backup, control remotely and sho
 |cleaning the machine| gives indication after every 30 minutes|
 collecting the clothes| dispenses the folded cloth|
 
-### 4.inputs and outputrs of the system
+### 4.Inputs and outputrs of the system
 |inputs| outputs|
 |---|---|
 |1.unfolded cloth| folded cloth|
 |2.electricity| display|
 |3.user input| acknowledgement|
 
-### 5.black box model
+### 5.Black box model
 
 
 ![black box](https://user-images.githubusercontent.com/42872650/47344896-2b69f380-d6c7-11e8-8fbb-a66d781649a3.PNG)
 
 
-### 6.glass box representation of the above system
+### 6.Glass box representation of the above system
 
 
 ![glass box](https://user-images.githubusercontent.com/42872650/47343554-f9a35d80-d6c3-11e8-8d22-b0b54f15c625.PNG)
 
 
 
-### 7. morphological chart by exploring the other alternative means of achieving the subfunctions
+### 7. Morphological chart by exploring the other alternative means of achieving the subfunctions
 |Function| Mean1| Mean2| Mean3| Mean4|
 |---|---|---|---|---|
 |1.display the number clothes folded| LCD screen| Remotely| Manually| Notification|
 |2.acknowledge the user after completion| display(LED)| Remotely| Voice command| 
 |3.collecting the folded cloth| Manually| keeping in racks| conveyor belt|
+
+### 8.Conceptual models
 
