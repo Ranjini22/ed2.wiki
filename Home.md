@@ -23,6 +23,14 @@ collecting the clothes| dispenses the folded cloth|
 |2.electricity| display|
 |3.user input| acknowledgement|
 
-### 5.blackbox model
+### 5.black box model
 
+### 6.glass box representation of the above system
+
+### 7. morphological chart by exploring the other alternative means of achieving the subfunctions
+|Function| Mean1| Mean2| Mean3| Mean4|
+|---|---|---|---|---|
+|1.display the number clothes folded| LCD screen| Remotely| Manually| Notification|
+|2.acknowledge the user after completion| display(LED)| Remotely| Voice command| 
+|3.collecting the folded cloth| Manually| keeping in racks| conveyor belt|
 
