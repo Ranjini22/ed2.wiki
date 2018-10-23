@@ -27,6 +27,11 @@ collecting the clothes| dispenses the folded cloth|
 
 ### 6.glass box representation of the above system
 
+
+![glass box](https://user-images.githubusercontent.com/42872650/47343554-f9a35d80-d6c3-11e8-8d22-b0b54f15c625.PNG)
+
+
+
 ### 7. morphological chart by exploring the other alternative means of achieving the subfunctions
 |Function| Mean1| Mean2| Mean3| Mean4|
 |---|---|---|---|---|
