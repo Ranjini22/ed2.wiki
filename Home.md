@@ -1,6 +1,6 @@
 ### 1.Problem definition
 
-Design a machine for folding clothes with power backup, control remotely and should be portable by wheels. that should provide the features of sensing and must display the number of clothes folded with acknowledgement function. weight of the machine should exceed 2 kg and cost of the machine should not exceed rs 5000. the machine should be able to fold 4 clthes in 30 minutes.
+Design a machine for folding clothes control automaticaly and should be portable.  weight of the machine should exceed 5 kg and cost of the machine should not exceed rs 5000. the machine should be able to fold 4 clthes in 30 minutes.
 
 ### 2.Usecase diagram
 
